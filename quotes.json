@@ -1,5 +1,130 @@
 {
   "quotes": [
-    { "date": "2026-12-22", "text": "This old dog can learn new tricks!", "author": "Dad" }
+    {
+      "date": "2026-12-22",
+      "text": "This old dog can learn new tricks!",
+      "author": "Dad"
+    },
+    {
+      "date": "2026-12-23",
+      "text": "That's one small step for [a] man, one giant leap for mankind.",
+      "author": "Neil Armstrong"
+    },
+    {
+      "date": "2026-12-24",
+      "text": "I don't normally hit a sand wedge 180 yards... but when I do, it's from a greenside bunker.",
+      "author": "The World's Most Interesting Man (ad character)"
+    },
+    {
+      "date": "2026-12-25",
+      "text": "Price is what you pay. Value is what you get.",
+      "author": "Warren Buffett"
+    },
+    {
+      "date": "2026-12-26",
+      "text": "Life is 10 percent what happens to me and 90 percent how I respond to it.",
+      "author": "Charles R. Swindoll (attributed; origin uncertain)"
+    },
+    {
+      "date": "2026-12-27",
+      "text": "The future ain't what it used to be.",
+      "author": "Yogi Berra"
+    },
+    {
+      "date": "2026-12-28",
+      "text": "Can you give us some tinted windows in the front so nobody can see me driving this thing?",
+      "author": "Dad"
+    },
+    {
+      "date": "2026-12-29",
+      "text": "In life you have to help yourself first, just like on a plane they say: put on your own oxygen mask before assisting others.",
+      "author": "Dad"
+    },
+    {
+      "date": "2026-12-30",
+      "text": "It's déjà vu all over again.",
+      "author": "Yogi Berra"
+    },
+    {
+      "date": "2026-12-31",
+      "text": "Trust, but verify.",
+      "author": "Ronald Reagan"
+    },
+    {
+      "date": "2027-01-01",
+      "text": "Mr. Gorbachev, tear down this wall!",
+      "author": "Ronald Reagan"
+    },
+    {
+      "date": "2027-01-02",
+      "text": "Our favorite holding period is forever.",
+      "author": "Warren Buffett"
+    },
+    {
+      "date": "2027-01-03",
+      "text": "I don't sit in first class, but I crop dust on my way through.",
+      "author": "BH"
+    },
+    {
+      "date": "2027-01-04",
+      "text": "Rule No. 1 is never lose money. Rule No. 2 is never forget rule No. 1.",
+      "author": "Warren Buffett"
+    },
+    {
+      "date": "2027-01-05",
+      "text": "It's only when the tide goes out that you learn who's been swimming naked.",
+      "author": "Warren Buffett"
+    },
+    {
+      "date": "2027-01-06",
+      "text": "You can observe a lot by watching.",
+      "author": "Yogi Berra"
+    },
+    {
+      "date": "2027-01-07",
+      "text": "Be fearful when others are greedy and greedy when others are fearful.",
+      "author": "Warren Buffett"
+    },
+    {
+      "date": "2027-01-08",
+      "text": "Milk 'em, you're making it awkward.",
+      "author": "BH"
+    },
+    {
+      "date": "2027-01-09",
+      "text": "Genius is one percent inspiration and ninety-nine percent perspiration.",
+      "author": "Thomas Edison (disputed)"
+    },
+    {
+      "date": "2027-01-10",
+      "text": "Simplify, simplify.",
+      "author": "Henry David Thoreau"
+    },
+    {
+      "date": "2027-01-11",
+      "text": "When you come to a fork in the road, take it.",
+      "author": "Yogi Berra"
+    },
+    {
+      "date": "2027-01-12",
+      "text": "It ain't over till it's over.",
+      "author": "Yogi Berra"
+    },
+    {
+      "date": "2027-01-13",
+      "text": "You just have to warm up the base.",
+      "author": "BH"
+    },
+    {
+      "date": "2027-01-14",
+      "text": "Don't believe everything you read on the internet.",
+      "author": "Abraham Lincoln (meme, misattributed)"
+    },
+    {
+      "date": "2027-01-15",
+      "text": "The unexamined life is not worth living.",
+      "author": "Socrates"
+    }
   ]
 }
+
